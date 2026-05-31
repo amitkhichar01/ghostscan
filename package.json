@@ -1,0 +1,13 @@
+{
+  "name": "ghostscan",
+  "version": "0.0.1",
+  "description": "Discover things that exist in a codebase but are no longer being used.",
+  "bin": {
+    "ghostscan": "./bin/ghostscan.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "scripts": {},
+  "keywords": [],
+  "author": "Amit khichar"
+}
